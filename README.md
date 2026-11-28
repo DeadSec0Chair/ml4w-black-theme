@@ -26,8 +26,8 @@ The installer checks for ML4W first and stops if it is not found.
 ## Install
 
 ```bash
-git clone https://github.com/DeadSec0Chair/ml4w-black.git
-cd ml4w-black
+git clone https://github.com/DeadSec0Chair/ml4w-black-theme.git
+cd ml4w-black-theme
 ./install.sh
 ```
 
